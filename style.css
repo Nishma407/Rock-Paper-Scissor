@@ -1,0 +1,76 @@
+
+h1{
+  background-color: rgb(11, 11, 70);
+  height:66px;
+  color:white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#moves{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.move{
+  height:150px;
+  width:150px;
+  background-color: rgb(245, 220, 241);
+  border-radius:100%;
+  display: inline-block;
+  justify-content: center;
+  align-items: center;
+  margin:20px;
+}
+.rock{
+  background-image: url("Rock.png");
+ background-size: cover;
+}
+.paper{
+  background-image: url("paper.png");
+ background-size: cover;
+}
+.scissors{
+  background-image: url("scissors.png");
+ background-size: cover;
+}
+.score{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size:50px;
+  color:black;
+  margin-bottom: 0px;
+}
+.scores {
+  margin-bottom: 0px;
+  margin-top: 30px;
+  margin-left:15px;
+}
+.name{
+  margin-left:15px;
+  font-size: 20px;
+  margin-bottom: 0px;
+  margin-top: 0px;
+
+}
+.result{
+  height:50px;
+  width:auto;
+  color:white;
+  font-size: 30px;
+  border-radius: 25px;;
+  background-color: rgb(11, 11, 70);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-right:15px ;
+  padding-left:15px ;
+}
+.heh{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  margin-top: 50px;
+}
